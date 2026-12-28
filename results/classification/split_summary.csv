@@ -1,0 +1,4 @@
+split,blur,clean,compression,cropping,missing_blocks,noise,originals
+test,120,300,125,128,126,111,300
+train,532,1400,568,557,536,552,1400
+val,130,300,134,131,117,126,300

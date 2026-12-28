@@ -1,0 +1,5 @@
+Python 3.11.5
+Windows-10-10.0.26300-SP0
+tensorflow: 2.21.0
+numpy: 1.26.4
+pandas: 2.2.3

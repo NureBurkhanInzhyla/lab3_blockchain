@@ -1,0 +1,61 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+keystore/
+secrets/
+credentials.json
+.npmrc
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node.js and Vite
+node_modules/
+dist/
+.vite/
+
+# Hardhat
+artifacts/
+cache/
+coverage/
+coverage.json
+chain/types/
+typechain-types/
+ignition/deployments/
+
+# Datasets
+data/
+dataset/
+datasets/
+*.tar.gz
+*.zip
+
+# Oracle runtime files
+runtime/
+
+# Logs
+*.log
+
+# IDE and temporary files
+.vscode/
+.idea/
+.claude/
+.agents/
+tempCodeRunnerFile.py
+.DS_Store
+Thumbs.db
